@@ -1,6 +1,6 @@
 # Suparna Beta - AI Mission Intelligence Platform
 
-Live App: https://suparnabeta.vercel.app
+Live App: https://suparna-beta.onrender.com
 
 AI-powered mission planning and data intelligence platform. Built for real-time data processing and mission-critical decision support.
 
