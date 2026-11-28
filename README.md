@@ -1,8 +1,10 @@
 # SUPARNA — Autonomous Surveillance Path Optimization & 3D Mission Visualizer
 
+> **Note (Early Prototype / Beta):** This is a very basic, early-stage proof-of-concept built to experiment with UAV coverage path planning and 3D mission visualization. It is a lightweight simulation prototype — not a production flight stack.
+
 **Live Demo:** https://404avinash.github.io/suparna_beta_/
 
-SUPARNA is a swift-inspired autonomous UAV surveillance path planning and 3D mission visualization platform. It plans optimal coverage missions over flat or rugged terrain (including LAC Ladakh border sectors) and visualizes them in real time with Three.js.
+SUPARNA is a simple, swift-inspired autonomous UAV surveillance path planning and 3D mission visualization prototype. It generates basic coverage missions over flat or terrain-based maps (including an LAC Ladakh sector demo) and visualizes them in the browser with Three.js.
 
 ## Features
 - **3D Mission Visualizer** — Interactive Three.js terrain, drone flight path, loiter patterns, coverage tracking, and HUD telemetry deployed on GitHub Pages.
@@ -28,6 +30,9 @@ python export_mission.py --map lac    # LAC border terrain
 - **Planner & Simulation:** Python, NumPy, Shapely, NetworkX, Pygame, Matplotlib
 - **3D Web Visualizer:** HTML5, JavaScript, Three.js (`OrbitControls`)
 - **Deployment:** GitHub Pages (automated via GitHub Actions)
+
+## Status & Limitations
+- Basic prototype / learning project — simplified 2D/3D kinematics, static pre-exported mission JSON (`web/mission.json`), and no live hardware or MAVLink integration.
 
 ## License
 MIT © 2025 Avinash Jha
